@@ -1,0 +1,14 @@
+Project: What Does a Derivative Mean?
+
+Narration: Original voice-over supplied by Sneha Sushil Bhadke; retained
+without trimming, speed changes, replacement, or added speech.
+
+Visuals: Original procedural illustrations and animations in render.py.
+No stock footage, external images, or background music are used.
+Typeface: Arial, a pre-installed macOS system font (not redistributed).
+
+Transcription: AI-assisted, local speech recognition using
+Systran/faster-whisper-small.en. The supplied audio is not uploaded.
+
+AI disclosure: AI-assisted transcription and procedural animation;
+the narration is the presenter's original recording.

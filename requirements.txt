@@ -1,0 +1,4 @@
+faster-whisper==1.2.1
+av<17
+numpy>=2,<3
+Pillow>=11,<13

@@ -1,0 +1,327 @@
+1
+00:00:00,000 --> 00:00:02,520
+Hello everyone, my name is Sneha Sushil Bhadke
+
+2
+00:00:02,520 --> 00:00:05,400
+and I'm from Turing Lambda batch. In this
+
+3
+00:00:05,400 --> 00:00:08,480
+animated video, I'll explain what a derivative means
+
+4
+00:00:08,480 --> 00:00:10,600
+and how it tells us the rate at
+
+5
+00:00:10,600 --> 00:00:13,380
+which something is changing. We'll use a graph
+
+6
+00:00:13,380 --> 00:00:15,500
+f of x equal to x squared to
+
+7
+00:00:15,500 --> 00:00:17,720
+find the slope at x equal to 2.
+
+9
+00:00:18,460 --> 00:00:20,540
+By the end, you will see how a
+
+10
+00:00:20,540 --> 00:00:23,400
+secant line moves towards a tangent line and
+
+11
+00:00:23,400 --> 00:00:26,340
+why the tangent slope gives us the derivative.
+
+12
+00:00:27,040 --> 00:00:30,040
+So, let's get started. Suppose a car is
+
+13
+00:00:30,040 --> 00:00:33,040
+moving along the road. If we know how
+
+14
+00:00:33,040 --> 00:00:36,500
+far it travels over 10 seconds, can't we
+
+15
+00:00:36,500 --> 00:00:39,720
+calculate its average speed? But what if we
+
+17
+00:00:39,720 --> 00:00:42,020
+want to know its speed at one exact
+
+18
+00:00:42,020 --> 00:00:46,000
+moment? A derivative helps us answer that question.
+
+19
+00:00:46,520 --> 00:00:48,860
+In this video, we will see how the
+
+20
+00:00:48,860 --> 00:00:51,320
+slope of a curve can describe how quickly
+
+21
+00:00:51,320 --> 00:00:55,000
+something is changing. Let's look at the graph
+
+22
+00:00:55,000 --> 00:00:57,580
+of function f of x equal to x
+
+23
+00:00:57,580 --> 00:01:00,980
+squared. The input is x and the output
+
+25
+00:01:00,980 --> 00:01:05,260
+is x multiplied by itself. For example, when
+
+26
+00:01:05,260 --> 00:01:07,780
+x equal to 2, the output is 4.
+
+27
+00:01:08,220 --> 00:01:10,700
+So, the graph passes through the point 2,
+
+28
+00:01:10,860 --> 00:01:14,540 4. The derivative tells us how steep the
+
+29
+00:01:14,540 --> 00:01:17,640
+graph is at a particular input. We'll find
+
+30
+00:01:17,640 --> 00:01:19,220
+out the slope at x equal to 2
+
+31
+00:01:19,220 --> 00:01:24,000
+and we'll build the answer from graph. To
+
+33
+00:01:24,000 --> 00:01:27,540
+measure slope, we need two points. We already
+
+34
+00:01:27,540 --> 00:01:29,500
+have one point at x equal to 2.
+
+35
+00:01:29,900 --> 00:01:33,380
+So, let's choose a second point, a point
+
+36
+00:01:33,380 --> 00:01:36,580
+little to the right at x equal to
+
+37
+00:01:36,580 --> 00:01:41,660
+2 plus h. The letter h represents the
+
+38
+00:01:41,660 --> 00:01:46,240
+small distance between two inputs. The slope between
+
+39
+00:01:46,240 --> 00:01:49,380
+these points is the change in the final
+
+41
+00:01:49,380 --> 00:01:52,020
+output divided by the change in the input.
+
+42
+00:01:53,140 --> 00:01:56,380
+In symbols, that is f of 2 plus
+
+43
+00:01:56,380 --> 00:02:01,000
+h minus f of 2 divided by h.
+
+44
+00:02:02,280 --> 00:02:05,420
+The straight line through these points is called
+
+45
+00:02:05,420 --> 00:02:09,700
+a secant line. Now watch what happens as
+
+46
+00:02:09,700 --> 00:02:12,720
+the second point moves closer to the first.
+
+47
+00:02:13,580 --> 00:02:17,260
+The secant line turns and approaches a line
+
+49
+00:02:17,260 --> 00:02:20,540
+that touches the curve at x equal to
+
+50
+00:02:20,540 --> 00:02:26,260 2. That line is called the tangent. Now
+
+51
+00:02:26,260 --> 00:02:29,060
+let's calculate the slope. Our function is f
+
+52
+00:02:29,060 --> 00:02:31,900
+of x equals to x square. At x
+
+53
+00:02:31,900 --> 00:02:33,800
+equal to 2, the output is f of
+
+54
+00:02:33,800 --> 00:02:36,740
+2 is equal to 4. At the nearby
+
+55
+00:02:36,740 --> 00:02:40,180
+input 2 plus h, the output is f
+
+57
+00:02:40,180 --> 00:02:44,080
+of 2 plus h is equal to 2
+
+58
+00:02:44,080 --> 00:02:47,340
+plus h whole square. So, the slope between
+
+59
+00:02:47,340 --> 00:02:51,320
+two points is 2 plus h whole square
+
+60
+00:02:51,320 --> 00:02:56,060
+minus 4 all divided by h. Let's expand
+
+61
+00:02:56,060 --> 00:02:59,360
+the square. 2 plus h whole square is
+
+62
+00:02:59,360 --> 00:03:04,680
+4 plus 4h plus h square. Subtracting 4
+
+63
+00:03:04,680 --> 00:03:09,680
+leaves 4h plus h square. Now divide each
+
+65
+00:03:09,680 --> 00:03:13,820
+term by h. The result is 4 plus
+
+66
+00:03:13,820 --> 00:03:17,800
+h. Here is an important detail. h is
+
+67
+00:03:17,800 --> 00:03:21,880
+not zero. We are dividing h so h
+
+68
+00:03:21,880 --> 00:03:27,560
+must be a non-zero. Instead, we ask what
+
+69
+00:03:27,560 --> 00:03:31,300
+happens as h gets closer and closer to
+
+70
+00:03:31,300 --> 00:03:35,940
+zero. As h approaches zero, 4 plus h
+
+71
+00:03:35,940 --> 00:03:40,050
+approaches 4. That means the tangent slope at
+
+73
+00:03:40,050 --> 00:03:43,290
+x equal to 2 is 4. We write
+
+74
+00:03:43,290 --> 00:03:46,270
+this as f dash 2 is equal to
+
+75
+00:03:46,270 --> 00:03:49,690 4. What does the answer 4 tell us?
+
+76
+00:03:50,390 --> 00:03:52,010
+At x equal to 2, the curve is
+
+77
+00:03:52,010 --> 00:03:56,050
+rising by about 4 vertical units for each
+
+78
+00:03:56,050 --> 00:03:59,310
+horizontal unit. This is the slope of the
+
+79
+00:03:59,310 --> 00:04:03,330
+tangent right at that point. The nearby secant
+
+81
+00:04:03,330 --> 00:04:06,770
+lines gives us the slopes over smaller intervals.
+
+82
+00:04:07,630 --> 00:04:11,590
+As those intervals become smaller, the slopes approach
+
+83
+00:04:11,590 --> 00:04:15,990 4. The derivative describes the curve's rate of
+
+84
+00:04:15,990 --> 00:04:21,490
+change at that exact input. Let's recap. A
+
+85
+00:04:21,490 --> 00:04:25,450
+secant line measures slope between two points. As
+
+86
+00:04:25,450 --> 00:04:28,870
+one point moves towards the other, the secant
+
+87
+00:04:28,870 --> 00:04:33,070
+approaches a tangent. A derivative is the tangent
+
+89
+00:04:33,070 --> 00:04:36,980
+slope found by taking limit. For f of
+
+90
+00:04:36,980 --> 00:04:39,630
+x equals to x square. The slope at
+
+91
+00:04:39,630 --> 00:04:43,810
+x equal to 2 is 4. Now pause
+
+92
+00:04:43,810 --> 00:04:46,230
+and try it. What do you think the
+
+93
+00:04:46,230 --> 00:04:48,150
+slope will be at x equal to 3?
+
+94
+00:04:49,150 --> 00:04:49,970
+Thanks for watching.
